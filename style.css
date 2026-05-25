@@ -1,0 +1,69 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #dff3ea;
+    margin: 20px;
+}
+
+.header{
+    background-color: blue;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.header h1{
+    margin-bottom: 10px;
+}
+
+.cards{
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.card{
+    padding: 20px;
+    flex: 1;
+    border-radius: 10px;
+    color: white;
+}
+
+.card:nth-child(1){
+    background-color: mediumaquamarine;
+}
+
+.card:nth-child(2){
+    background-color: #38ef7d;
+}
+
+.card:nth-child(3){
+    background-color: #ff6a00;
+}
+
+.categories{
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.category{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid #ccc;
+}
+
+.transactions{
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.transaction{
+    background-color: #f4f4f4;
+    padding: 15px;
+    margin-top: 10px;
+    border-radius: 10px;
+}
